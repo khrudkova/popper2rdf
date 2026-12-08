@@ -5,6 +5,8 @@
 
 ## Pipeline input paths
 
+The [Phase 1a reproduction guide](../experiments/ilp-meets-rdf/phase-01-rule-correspondence/README.md) lists the verified RDF graph for each benchmark.
+
 The archived pipeline JSON files use paths from the RDFRules server used in the experiments. In a local copy of each `-rules.json` or `-eval.json` file, set `parameters.path` on the `LoadGraph` step to the corresponding converted `.nt` file. Use a path accessible to the RDFRules server, such as the mounted path inside its container. Then load the edited JSON in RDFRules.
 
 # 1. numeric-zendo1

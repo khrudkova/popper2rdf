@@ -1,0 +1,4022 @@
+[
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t13>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t13>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t276>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t276>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t529>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t529>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t512>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t512>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t697>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t697>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t368>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t368>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t106>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t106>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t951>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t951>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t965>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t965>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t962>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t962>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t525>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t525>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t550>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t550>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t385>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t385>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t59>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t59>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t912>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t912>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t143>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t143>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t22>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t22>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t810>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t810>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t792>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t792>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t214>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t214>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t991>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t991>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t929>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t929>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t452>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t452>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t210>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t210>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t35>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t35>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t145>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t145>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t213>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t213>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t194>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t194>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t545>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t545>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t750>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t750>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t837>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t837>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t364>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t364>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t808>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t808>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t536>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t536>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t977>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t977>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t946>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t946>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t622>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t622>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t630>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t630>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t446>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t446>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t330>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t330>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t435>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t435>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t755>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t755>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t846>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t846>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t396>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t396>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t539>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t539>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t776>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t776>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t500>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t500>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t745>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t745>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t358>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t358>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t635>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t635>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t961>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t961>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t428>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t428>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t93>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t93>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t199>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t199>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t268>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t268>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t27>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t27>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t129>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t129>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t412>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t412>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t209>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t209>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t229>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t229>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t327>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t327>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t899>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t899>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t134>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t134>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t793>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t793>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t181>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t181>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t971>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t971>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t876>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t876>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t734>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t734>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t551>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t551>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t506>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t506>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t881>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t881>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t355>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t355>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t855>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t855>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t592>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t592>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t356>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t356>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t826>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t826>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t249>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t249>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t136>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t136>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<f>",
+          "subject": "<t82>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 1
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t82>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t153>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t153>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t644>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t644>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t192>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t192>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t425>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t425>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t187>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t187>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t777>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t777>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t581>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t581>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t981>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t981>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t287>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t287>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t88>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t88>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t710>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t710>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t467>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t467>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t816>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t816>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t931>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t931>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t510>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t510>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t179>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t179>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t80>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t80>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t90>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t90>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t982>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t982>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t730>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t730>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t419>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t419>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t337>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t337>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t280>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t280>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t305>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t305>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t284>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t284>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t790>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t790>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t438>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t438>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t937>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t937>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t340>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t340>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t34>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t34>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t32>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t32>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t862>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t862>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t520>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t520>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t564>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t564>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t263>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t263>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t526>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t526>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t261>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t261>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t555>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t555>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t188>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t188>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t309>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t309>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t672>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t672>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t686>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t686>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t516>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t516>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t304>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t304>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t904>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t904>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t442>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t442>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t511>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t511>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t6>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t6>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t952>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t952>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t680>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t680>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t380>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t380>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t709>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t709>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t89>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t89>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t759>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t759>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t685>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t685>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t927>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t927>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t729>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t729>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t595>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t595>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t561>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t561>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t671>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t671>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t918>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t918>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t264>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t264>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t306>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t306>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t979>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t979>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t92>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t92>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t83>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t83>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t866>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t866>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t725>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t725>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t124>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t124>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t948>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t948>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t878>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t878>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t290>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t290>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t541>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t541>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t361>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t361>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t201>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t201>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t593>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t593>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t783>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t783>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t398>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t398>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t714>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t714>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t113>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t113>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t563>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t563>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t133>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t133>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t285>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t285>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t523>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t523>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t596>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t596>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t353>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t353>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t448>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t448>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t376>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t376>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t604>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t604>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t163>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t163>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t586>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t586>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t921>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t921>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t182>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t182>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t65>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t65>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t445>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t445>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t740>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t740>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t274>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t274>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t278>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t278>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t774>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t774>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t606>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t606>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t999>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t999>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t418>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t418>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t231>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t231>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t44>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t44>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t727>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t727>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t375>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t375>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t332>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t332>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t168>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t168>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t72>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t72>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t864>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t864>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t624>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t624>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t463>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t463>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t323>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t323>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t289>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t289>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t234>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t234>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t928>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t928>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t421>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t421>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t427>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t427>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t967>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t967>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t115>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t115>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t335>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t335>"
+      },
+      "p": "<f>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<f>",
+          "subject": "<t615>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<t615>"
+      },
+      "p": "<f>"
+    }
+  }
+]

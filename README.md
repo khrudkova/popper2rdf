@@ -2,6 +2,8 @@
 ## Package overview
 This package contains method for converting the datasets used by the ILP system [Popper](https://github.com/logic-and-learning-lab/Popper) to RDF. The serialization format currently supported is N-Triples.
 To create an RDF graph and to serialize it into the file we use the `rdflib` package. The library handles the automatic annotation of literals in the output.
+## Experiments
+See the [experiment index](experiments/README.md) for study-specific inputs, settings, and results.
 ## Dependencies
 - rdflib
 ## Input

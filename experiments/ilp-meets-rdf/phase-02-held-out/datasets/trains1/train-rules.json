@@ -1,0 +1,107 @@
+[
+  {
+    "name": "LoadGraph",
+    "parameters": {
+      "path": "/temp/trains1_train.nt"
+    }
+  },
+  {
+    "name": "Index",
+    "parameters": {
+      "train": [],
+      "test": []
+    }
+  },
+  {
+    "name": "Mine",
+    "parameters": {
+      "thresholds": [
+        {
+          "name": "MaxRuleLength",
+          "value": 6
+        },
+        {
+          "name": "MinHeadSize",
+          "value": 2
+        },
+        {
+          "name": "MinHeadCoverage",
+          "value": 0.01
+        },
+        {
+          "name": "LocalTimeout",
+          "value": 1000,
+          "me": 0,
+          "dme": false
+        }
+      ],
+      "ruleConsumers": [
+        {
+          "name": "inMemory"
+        }
+      ],
+      "patterns": [
+        {
+          "body": [],
+          "head": {
+            "subject": {
+              "name": "Any"
+            },
+            "predicate": {
+              "name": "Constant",
+              "value": "<f>"
+            },
+            "object": {
+              "name": "Constant",
+              "value": "true"
+            },
+            "graph": {
+              "name": "Any"
+            }
+          },
+          "exact": false,
+          "orderless": true
+        }
+      ],
+      "constraints": [
+        {
+          "name": "OnlyObjectConstants"
+        }
+      ],
+      "parallelism": 0
+    }
+  },
+  {
+    "name": "ComputeSupport",
+    "parameters": {
+      "name": "HeadCoverage",
+      "min": 0.01
+    }
+  },
+  {
+    "name": "ComputeConfidence",
+    "parameters": {
+      "name": "StandardConfidence",
+      "min": 0.75
+    }
+  },
+  {
+    "name": "SortRuleset",
+    "parameters": {
+      "by": []
+    }
+  },
+  {
+    "name": "Prune",
+    "parameters": {
+      "strategy": "DataCoveragePruning",
+      "onlyFunctionalProperties": false,
+      "onlyExistingTriples": true,
+      "injectiveMapping": true
+    }
+  },
+  {
+    "name": "GetRules",
+    "parameters": {}
+  }
+]

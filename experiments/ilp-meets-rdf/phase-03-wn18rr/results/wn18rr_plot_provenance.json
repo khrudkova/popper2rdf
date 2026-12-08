@@ -1,0 +1,573 @@
+{
+  "source": {
+    "workbook": "times.xlsx",
+    "sheet": "List1",
+    "sha256": "dac5bc0310b013d9d44b65a298a7ee13826be19499755bfaaf47747374097321",
+    "read_only": true,
+    "data_only": true
+  },
+  "source_labels": {
+    "F1": "regular",
+    "F14": "noisy",
+    "M1": "regular+recursion",
+    "M14": "noisy+recursion"
+  },
+  "source_headers": {
+    "G1": "sample_size",
+    "H1": "Popper_time",
+    "I1": "RDFRules_time",
+    "J1": "num_rules_Popper",
+    "K1": "num_rules_RDRules",
+    "G14": "sample_size",
+    "H14": "Popper_time",
+    "I14": "RDFRules_time",
+    "J14": "num_rules_Popper",
+    "K14": "num_rules_RDRules",
+    "N1": "sample_size",
+    "O1": "Popper_time",
+    "P1": "RDFRules_time",
+    "Q1": "num_rules_Popper",
+    "R1": "num_rules_RDRules",
+    "N14": "sample_size",
+    "O14": "Popper_time",
+    "P14": "RDFRules_time",
+    "Q14": "num_rules_Popper",
+    "R14": "num_rules_RDRules"
+  },
+  "ranges": {
+    "nonrecursive_regular": {
+      "sample": "G2:G11",
+      "popper_runtime": "H2:H11",
+      "rdf_runtime": "I2:I11",
+      "popper_rules": "J2:J11",
+      "rdf_rules": "K2:K11"
+    },
+    "nonrecursive_noisy": {
+      "sample": "G15:G24",
+      "popper_runtime": "H15:H24",
+      "rdf_runtime": "I15:I24",
+      "popper_rules": "J15:J24",
+      "rdf_rules": "K15:K24"
+    },
+    "recursive_regular": {
+      "sample": "N2:N11",
+      "popper_runtime": "O2:O11",
+      "rdf_runtime": "P2:P11",
+      "popper_rules": "Q2:Q11",
+      "rdf_rules": "R2:R11"
+    },
+    "recursive_noisy": {
+      "sample": "N15:N24",
+      "popper_runtime": "O15:O24",
+      "rdf_runtime": "P15:P24",
+      "popper_rules": "Q15:Q24",
+      "rdf_rules": "R15:R24"
+    }
+  },
+  "raw_data": {
+    "nonrecursive_regular": {
+      "sample": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "popper_runtime": [
+        7.02,
+        13.16,
+        18.07,
+        24.66,
+        32.98,
+        36.39,
+        46.08,
+        46.46,
+        56.3,
+        62.06
+      ],
+      "rdf_runtime": [
+        1,
+        2.15,
+        6.75,
+        15.93,
+        38.4,
+        93.38,
+        159.7,
+        253.16,
+        364.04,
+        513.61
+      ],
+      "popper_rules": [
+        11,
+        20,
+        20,
+        20,
+        18,
+        18,
+        15,
+        17,
+        13,
+        13
+      ],
+      "rdf_rules": [
+        2,
+        21,
+        54,
+        101,
+        138,
+        202,
+        248,
+        278,
+        292,
+        277
+      ]
+    },
+    "nonrecursive_noisy": {
+      "sample": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "popper_runtime": [
+        6.33,
+        12.94,
+        19.51,
+        25.22,
+        31.21,
+        37.55,
+        45.09,
+        47.64,
+        57.12,
+        62.62
+      ],
+      "rdf_runtime": [
+        1,
+        2.15,
+        6.75,
+        15.93,
+        38.4,
+        93.38,
+        159.7,
+        253.16,
+        364.04,
+        513.61
+      ],
+      "popper_rules": [
+        2,
+        8,
+        10,
+        13,
+        11,
+        9,
+        9,
+        9,
+        7,
+        6
+      ],
+      "rdf_rules": [
+        2,
+        21,
+        54,
+        101,
+        138,
+        202,
+        248,
+        278,
+        292,
+        277
+      ]
+    },
+    "recursive_regular": {
+      "sample": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "popper_runtime": [
+        "1200,39 - timeout",
+        "1200,39 - timeout",
+        "1200,39 - timeout",
+        "1200,39 - timeout",
+        "1200,39 - timeout",
+        "1200,39 - timeout",
+        "1200,39 - timeout",
+        "1200,39 - timeout",
+        "1200,39 - timeout",
+        "1200,39 - timeout"
+      ],
+      "rdf_runtime": [
+        1,
+        4.64,
+        9.4,
+        22.17,
+        61.28,
+        143.14,
+        253.35,
+        418.06,
+        600.14,
+        853.83
+      ],
+      "popper_rules": [
+        "x",
+        "x",
+        "x",
+        "x",
+        "x",
+        "x",
+        "x",
+        "x",
+        "x",
+        "x"
+      ],
+      "rdf_rules": [
+        3,
+        56,
+        105,
+        190,
+        303,
+        350,
+        409,
+        454,
+        442,
+        269
+      ]
+    },
+    "recursive_noisy": {
+      "sample": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "popper_runtime": [
+        "1200,25 - timeout",
+        "1200,25 - timeout",
+        "1200,25 - timeout",
+        "1200,25 - timeout",
+        "1200,25 - timeout",
+        "1200,25 - timeout",
+        "1200,25 - timeout",
+        "1200,25 - timeout",
+        "1200,25 - timeout",
+        "1200,25 - timeout"
+      ],
+      "rdf_runtime": [
+        1,
+        4.64,
+        9.4,
+        22.17,
+        61.28,
+        143.14,
+        253.35,
+        418.06,
+        600.14,
+        853.83
+      ],
+      "popper_rules": [
+        "x",
+        "x",
+        "x",
+        "x",
+        "x",
+        "x",
+        "x",
+        "x",
+        "x",
+        "x"
+      ],
+      "rdf_rules": [
+        3,
+        56,
+        105,
+        190,
+        303,
+        350,
+        409,
+        454,
+        442,
+        269
+      ]
+    }
+  },
+  "plot_data": {
+    "nonrecursive_regular": {
+      "sample": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "popper_runtime": [
+        7.02,
+        13.16,
+        18.07,
+        24.66,
+        32.98,
+        36.39,
+        46.08,
+        46.46,
+        56.3,
+        62.06
+      ],
+      "rdf_runtime": [
+        1,
+        2.15,
+        6.75,
+        15.93,
+        38.4,
+        93.38,
+        159.7,
+        253.16,
+        364.04,
+        513.61
+      ],
+      "popper_rules": [
+        11,
+        20,
+        20,
+        20,
+        18,
+        18,
+        15,
+        17,
+        13,
+        13
+      ],
+      "rdf_rules": [
+        2,
+        21,
+        54,
+        101,
+        138,
+        202,
+        248,
+        278,
+        292,
+        277
+      ]
+    },
+    "nonrecursive_noisy": {
+      "sample": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "popper_runtime": [
+        6.33,
+        12.94,
+        19.51,
+        25.22,
+        31.21,
+        37.55,
+        45.09,
+        47.64,
+        57.12,
+        62.62
+      ],
+      "rdf_runtime": [
+        1,
+        2.15,
+        6.75,
+        15.93,
+        38.4,
+        93.38,
+        159.7,
+        253.16,
+        364.04,
+        513.61
+      ],
+      "popper_rules": [
+        2,
+        8,
+        10,
+        13,
+        11,
+        9,
+        9,
+        9,
+        7,
+        6
+      ],
+      "rdf_rules": [
+        2,
+        21,
+        54,
+        101,
+        138,
+        202,
+        248,
+        278,
+        292,
+        277
+      ]
+    },
+    "recursive_regular": {
+      "sample": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "popper_runtime": [
+        1200.39,
+        1200.39,
+        1200.39,
+        1200.39,
+        1200.39,
+        1200.39,
+        1200.39,
+        1200.39,
+        1200.39,
+        1200.39
+      ],
+      "rdf_runtime": [
+        1,
+        4.64,
+        9.4,
+        22.17,
+        61.28,
+        143.14,
+        253.35,
+        418.06,
+        600.14,
+        853.83
+      ],
+      "popper_rules": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "rdf_rules": [
+        3,
+        56,
+        105,
+        190,
+        303,
+        350,
+        409,
+        454,
+        442,
+        269
+      ]
+    },
+    "recursive_noisy": {
+      "sample": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "popper_runtime": [
+        1200.25,
+        1200.25,
+        1200.25,
+        1200.25,
+        1200.25,
+        1200.25,
+        1200.25,
+        1200.25,
+        1200.25,
+        1200.25
+      ],
+      "rdf_runtime": [
+        1,
+        4.64,
+        9.4,
+        22.17,
+        61.28,
+        143.14,
+        253.35,
+        418.06,
+        600.14,
+        853.83
+      ],
+      "popper_rules": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "rdf_rules": [
+        3,
+        56,
+        105,
+        190,
+        303,
+        350,
+        409,
+        454,
+        442,
+        269
+      ]
+    }
+  },
+  "timeout_display": {
+    "configured_budget_seconds": 1200,
+    "plotted_values": "Recorded wall-clock timeout stops, retained separately for each Popper configuration.",
+    "completion_times": "Censored; not measured by these runs.",
+    "missing_rule_counts": "Workbook x markers are unavailable results, represented as null and omitted."
+  }
+}

@@ -1,0 +1,127 @@
+[
+  {
+    "name": "LoadGraph",
+    "parameters": {
+      "path": "/wn18rr.nt"
+    }
+  },
+  {
+    "name": "Index",
+    "parameters": {
+      "train": [],
+      "test": []
+    }
+  },
+  {
+    "name": "Mine",
+    "parameters": {
+      "thresholds": [
+        {
+          "name": "MaxRuleLength",
+          "value": 6
+        }
+      ],
+      "ruleConsumers": [
+        {
+          "name": "inMemory"
+        }
+      ],
+      "patterns": [
+        {
+          "body": [],
+          "head": {
+            "subject": {
+              "name": "Any"
+            },
+            "predicate": {
+              "name": "Constant",
+              "value": "<verb_group>"
+            },
+            "object": {
+              "name": "Any"
+            },
+            "graph": {
+              "name": "Any"
+            }
+          },
+          "exact": false,
+          "orderless": true
+        }
+      ],
+      "constraints": [
+        {
+          "name": "WithoutConstants"
+        }
+      ],
+      "parallelism": 0
+    }
+  },
+  {
+    "name": "ComputeConfidence",
+    "parameters": {
+      "name": "StandardConfidence",
+      "min": 0.001
+    }
+  },
+  {
+    "name": "SortRuleset",
+    "parameters": {
+      "by": []
+    }
+  },
+  {
+    "name": "Prune",
+    "parameters": {
+      "strategy": "DataCoveragePruning",
+      "onlyFunctionalProperties": false,
+      "onlyExistingTriples": true,
+      "injectiveMapping": true
+    }
+  },
+  {
+    "name": "Predict",
+    "parameters": {
+      "rules": [],
+      "chooseTestSet": false,
+      "predictedResults": [],
+      "headVariablePreMapping": {
+        "type": "noMapping"
+      },
+      "injectiveMapping": true,
+      "mergeTestAndTrainForPrediction": true,
+      "onlyTestCoveredPredictions": false
+    }
+  },
+  {
+    "name": "GroupPredictions",
+    "parameters": {
+      "useScorer": true,
+      "scorer": {
+        "type": "maximum",
+        "confidence": "default"
+      },
+      "useConsumer": false,
+      "confidence": "default"
+    }
+  },
+  {
+    "name": "ToPredictionTasks",
+    "parameters": {
+      "confidence": "default",
+      "generator": {
+        "type": "testPatterns",
+        "patterns": [
+          {
+            "p": "<verb_group>"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Evaluate",
+    "parameters": {
+      "ranking": "test"
+    }
+  }
+]

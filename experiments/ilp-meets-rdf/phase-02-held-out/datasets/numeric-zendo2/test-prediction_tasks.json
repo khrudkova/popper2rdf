@@ -1,0 +1,242 @@
+[
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<zendo>",
+          "subject": "<35>"
+        },
+        "rules": [],
+        "predictedResult": "Negative",
+        "score": 0.75
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<35>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<zendo>",
+          "subject": "<7>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0.75
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<7>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<zendo>",
+          "subject": "<55>"
+        },
+        "rules": [],
+        "predictedResult": "Negative",
+        "score": 0.8333333333333334
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<55>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<zendo>",
+          "subject": "<8>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0.85
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<8>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<zendo>",
+          "subject": "<20>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0.85
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<20>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": true,
+          "predicate": "<zendo>",
+          "subject": "<0>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0.85
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<0>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<zendo>",
+          "subject": "<3>"
+        },
+        "rules": [],
+        "predictedResult": "Negative",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<3>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<zendo>",
+          "subject": "<38>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<38>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<zendo>",
+          "subject": "<30>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<30>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<zendo>",
+          "subject": "<48>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<48>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<zendo>",
+          "subject": "<54>"
+        },
+        "rules": [],
+        "predictedResult": "Positive",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<54>"
+      },
+      "p": "<zendo>"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "triple": {
+          "object": false,
+          "predicate": "<zendo>",
+          "subject": "<23>"
+        },
+        "rules": [],
+        "predictedResult": "Negative",
+        "score": 0
+      }
+    ],
+    "predictionTask": {
+      "c": {
+        "s": "<23>"
+      },
+      "p": "<zendo>"
+    }
+  }
+]
