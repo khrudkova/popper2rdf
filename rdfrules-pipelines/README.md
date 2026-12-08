@@ -1,7 +1,12 @@
 # popper2rdf evaluation experiments
 - [RDFRules](https://github.com/propi/rdfrules) v1.9.0.
-- [Popper](https://github.com/logic-and-learning-lab/Popper/tree/main) v4.3.0
+- [Popper](https://github.com/logic-and-learning-lab/Popper/tree/v4.3.0) v4.3.0
 - [numsynth-aaai23](https://github.com/celinehocquette/numsynth-aaai23/tree/main)
+
+## Pipeline input paths
+
+The archived pipeline JSON files use paths from the RDFRules server used in the experiments. In a local copy of each `-rules.json` or `-eval.json` file, set `parameters.path` on the `LoadGraph` step to the corresponding converted `.nt` file. Use a path accessible to the RDFRules server, such as the mounted path inside its container. Then load the edited JSON in RDFRules.
+
 # 1. numeric-zendo1
 - dataset [source](https://github.com/celinehocquette/numsynth-aaai23/tree/main/numsynth/examples/numeric-zendo1)
 - dataset contains 60 examples, 30 positive and 30 negative
@@ -214,7 +219,7 @@ For this pipeline, following settings are used:
 | ------------------- | ------------------------------------ |
 | Maximun rule length  | 6                                     |
 | Minimum head size    | 2                                     |
-| Mininmum head coverage | 0.35                                  |
+| Minimum head coverage | 0.01                                  |
 | Refinement timeout   | 1000 ms                               |
 | Patterns             | \* => (? <f> true) |
 | Constraints          | With constants at objects position    |
@@ -271,7 +276,7 @@ f(A):- has_car(A,C),three_wheels(C),has_car(A,B),long(B),roof_closed(B).
 ******************************
 ```
 # 4. imdb3
-- dataset [source](https://github.com/logic-and-learning-lab/Popper/tree/main/examples/trains1)
+- dataset [source](https://github.com/logic-and-learning-lab/Popper/tree/main/examples/imdb3)
 - dataset contains 121 801 examples, 4 075 positive and 117 726 negative
 
 The Internet Movie Database (IMDb) is an online database containing information about movies, TV shows, and video games, as well as actors, directors, and other film industry professionals.
@@ -289,7 +294,7 @@ For this pipeline, following settings are used:
 | Maximum rule length | 6 |
 | Refinement timeout | 5000 ms |
 |Patterns| (? <not_f> <f> ?) => (? <f> ?) (? <not_f> <f> ?) ^ (? <not_f> <f> ?) => (? <f> ?) (? <not_f> <f> ?) ^ (? <not_f> <f> ?) ^ (? <not_f> <f> ?) => (? <f> ?) (? <not_f> , <f> ?) ^ (? <not_f> <f> ?) ^ (? <not_f> <f> ?) ^ (? <not_f> <f> ?) => (? <f> ?) (? <not_f> <f> ?) ^ (? <not_f> <f> ?) ^ (? <not_f> <f> ?) ^ (? <not_f> <f> ?) ^ (? <not_f> <f> ?) => (? <f> ?)|
-| Constraints | With constants at objects position -> Without constants for selected predicates (<has_property>, object) |
+| Constraints | Constants are allowed only in the object position of `<has_property>`. |
 | Recompute support | Support, minimum 1 |
 | CWA confidence | 0.5 |
 | Sort | CWA confidence |
