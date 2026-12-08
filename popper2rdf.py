@@ -1,6 +1,57 @@
 import re
 from rdflib import Graph, Literal, RDF, URIRef, Namespace
 
+_QUOTED = r"'(?:''|\\.|[^'\\])*'|\"(?:\"\"|\\.|[^\"\\])*\""
+_COMMENT_START = re.compile(r"/\*|%|" + _QUOTED)
+_BLOCK_COMMENT = re.compile(r"/\*|\*/")
+_FLAT_ARGUMENT = re.compile(r"(?:" + _QUOTED + r"|[^\s,()\[\]{}'\"]+)")
+
+
+def _fact_lines(source):
+    """Yield complete lines of code outside comments and multiline statements."""
+    block_depth = 0
+    continuing = False
+    for line in source:
+        code = []
+        start = 0
+        while start < len(line):
+            if block_depth:
+                marker = _BLOCK_COMMENT.search(line, start)
+                if marker is None:
+                    break
+                block_depth += 1 if marker[0] == '/*' else -1
+            else:
+                marker = _COMMENT_START.search(line, start)
+                if marker is None:
+                    code.append(line[start:])
+                    break
+                code.append(line[start:marker.start()])
+                if marker[0] == '%':
+                    break
+                if marker[0] == '/*':
+                    block_depth = 1
+                    code.append(' ')
+                else:
+                    code.append(marker[0])
+            start = marker.end()
+
+        statement = ''.join(code).strip()
+        if statement:
+            complete = statement.endswith('.')
+            if complete and not continuing:
+                yield statement
+            continuing = not complete
+
+
+def _flat_arguments(text):
+    parts = [part.strip() for part in text.split(',')]
+    # Compound terms, variables, and whitespace inside identifiers are unsupported.
+    if any(not _FLAT_ARGUMENT.fullmatch(part) or any(c.isspace() for c in part)
+           or part[0] == '_' or part[0].isupper() for part in parts):
+        return None
+    return parts
+
+
 def is_integer(s):
     try:
         int(s)
@@ -9,6 +60,9 @@ def is_integer(s):
         return False
 
 def is_float(s):
+    # Python accepts these Prolog atom names as floating-point values.
+    if isinstance(s, str) and s.lower().lstrip('+-') in {'nan', 'inf', 'infinity'}:
+        return False
     try:
         float(s)
         return True
@@ -58,13 +112,14 @@ def popper2rdf(dataset_name,
 
     bk_pattern = re.compile(r'^(\w+)\((.+)\)\.$')
 
-    with open(bk_file, 'r') as f:
-        for line in f:
-            match = bk_pattern.match(line)
+    with open(bk_file, 'r', encoding='utf-8-sig') as f:
+        for line in _fact_lines(f):
+            match = bk_pattern.fullmatch(line)
             if match:
                 predicate = match.group(1)
-                reduced_triple = match.group(2).split(',')
-                reduced_triple = [s.strip() for s in reduced_triple]
+                reduced_triple = _flat_arguments(match.group(2))
+                if reduced_triple is None:
+                    continue
 
                 if len(reduced_triple) == 1:
                     graph_bk.add((URIRef(reduced_triple[0]), URIRef(universal_predicate_1), URIRef(predicate)))
@@ -92,16 +147,17 @@ def popper2rdf(dataset_name,
 
     graph_exs = Graph()
 
-    exs_pattern = re.compile('(pos|neg)\((\w+)\((.+)\)\)\.')
+    exs_pattern = re.compile(r'(pos|neg)\((\w+)\((.+)\)\)\.')
 
-    with open(exs_file, 'r') as f:
-        for line in f:
-            match = exs_pattern.match(line)
+    with open(exs_file, 'r', encoding='utf-8-sig') as f:
+        for line in _fact_lines(f):
+            match = exs_pattern.fullmatch(line)
             if match:
                 positive = match.group(1) == 'pos'
                 predicate = match.group(2)
-                reduced_triple = match.group(3).split(',')
-                reduced_triple = [s.strip() for s in reduced_triple]
+                reduced_triple = _flat_arguments(match.group(3))
+                if reduced_triple is None:
+                    continue
 
                 if len(reduced_triple) == 1:
                     if positive:
@@ -125,9 +181,9 @@ def popper2rdf(dataset_name,
                     subj = subject_prefix + match.group(0)
                     if remove_spaces: subj = subj.replace(' ', '')
                     if positive:
-                        pred = predicate + negation_prefix
+                        pred = predicate + predicate_suffix
                     else:
-                        pred = negation_prefix + predicate + negation_prefix
+                        pred = negation_prefix + predicate + predicate_suffix
                     # TODO: for now predicates are numbered from 1 (later will be configurable)
                     for i in range(len(reduced_triple)):
                         if is_integer(reduced_triple[i]):
